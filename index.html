@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vaani - Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&family=Varela+Round&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Varela Round', sans-serif;
+        }
+
+        .gradient-text {
+            background-image: linear-gradient(to right, #a66ce4, #9c97f1);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-white">
+
+    <header class="sticky top-0 z-50">
+        <nav class="bg-slate-900 flex justify-between items-center p-4 md:p-6 lg:px-20">
+            <div class="text-xl md:text-2xl font-bold text-violet-500 tracking-wide">
+                Vaani's Portfolio
+            </div>
+            <ul class="hidden md:flex space-x-4 md:space-x-8">
+                <li><a href="#home" class="text-white hover:text-violet-400 transition-colors duration-300">Home</a></li>
+                <li><a href="#about" class="text-white hover:text-violet-400 transition-colors duration-300">About</a></li>
+                <li><a href="#projects" class="text-white hover:text-violet-400 transition-colors duration-300">Projects</a></li>
+                <li><a href="#contact" class="text-white hover:text-violet-400 transition-colors duration-300">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container mx-auto">
+        <section id="home" class="flex flex-col md:flex-row items-center justify-center py-16 px-4 md:px-8 space-y-8 md:space-y-0 md:space-x-12 min-h-screen">
+            <div class="w-full md:w-1/2 text-center md:text-left">
+                <h1 class="text-3xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-4">
+                    Hi, My name is <span class="gradient-text">Vaani</span>
+                </h1>
+                <h2 class="text-xl md:text-3xl font-semibold text-gray-400">
+                    and I am a passionate <span id="element" class="text-violet-400"></span>
+                </h2>
+                <div class="mt-8 space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="assets/Resume.png"
+                        class="inline-block px-6 py-3 border-2 border-violet-500 rounded-full font-semibold bg-transparent text-white hover:bg-violet-500 hover:text-slate-950 transition-all duration-300">Download
+                        Resume</a>
+                    <a href="https://github.com/vaani1290" target="_blank"
+                        class="inline-block px-6 py-3 border-2 border-violet-500 rounded-full font-semibold bg-violet-500 text-slate-950 hover:bg-transparent hover:text-violet-500 transition-all duration-300">Visit
+                        GitHub</a>
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 flex justify-center">
+    <img src="assets/developer.jpeg" alt="Developer Vaani"
+        class="rounded-full w-48 h-48 md:w-64 md:h-64 object-cover object-[30%_20%] shadow-xl border-4 border-violet-500">
+</div>
+        </section>
+
+    
+
+        <section id="about" class="py-12 px-4 md:px-8">
+            <h1 class="text-3xl md:text-4xl font-bold text-center mb-10">About Me</h1>
+            <div class="flex flex-col md:flex-row items-center md:items-start space-y-8 md:space-y-0 md:space-x-12">
+                <div class="w-full md:w-1/2">
+                    <p class="text-lg text-gray-400 leading-relaxed">
+                        Hello! I'm Vaani, a passionate and dedicated developer with a knack for building beautiful and functional web applications. My journey into coding began with a fascination for how websites work, and it quickly grew into a career where I love solving problems and bringing ideas to life through code.
+                    </p>
+                    <p class="text-lg text-gray-400 leading-relaxed mt-4">
+                        I specialize in front-end development, using modern technologies like *React* and *Tailwind CSS* to create dynamic and responsive user interfaces. I also have experience with back-end technologies like **Node.js** and **MongoDB**, which allows me to build robust, full-stack applications. I'm a continuous learner, always exploring new tools and frameworks to improve my skills and deliver the best possible results.
+                    </p>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <p class="text-gray-500 text-lg md:text-xl text-center">What I have done so far</p>
+                    <h2 class="text-2xl md:text-3xl font-bold text-center mb-6">Skills & Expertise</h2>
+                    <div class="flex flex-wrap justify-center gap-6">
+                        <div class="bg-gray-800 p-6 rounded-lg shadow-xl w-64 text-center transform transition-transform hover:scale-105">
+                            <img src="assets/html_icon.png" alt="HTML Dev" class="mx-auto w-16 h-16 mb-4">
+                            <div class="font-bold text-violet-400 text-lg mb-2">HTML/CSS</div>
+                            <p class="text-sm text-gray-400">Crafted responsive and accessible websites.</p>
+                        </div>
+                        <div class="bg-gray-800 p-6 rounded-lg shadow-xl w-64 text-center transform transition-transform hover:scale-105">
+                            <img src="assets/js_icon.png" alt="JavaScript Dev" class="mx-auto w-16 h-16 mb-4">
+                            <div class="font-bold text-violet-400 text-lg mb-2">JavaScript</div>
+                            <p class="text-sm text-gray-400">JavaScript is a versatile programming language used to create dynamic and interactive content on websites.</span></p>
+                        </div>
+                        <div class="bg-gray-800 p-6 rounded-lg shadow-xl w-64 text-center transform transition-transform hover:scale-105">
+                            <img src="assets/react_icon.png" alt="React Dev" class="mx-auto w-16 h-16 mb-4">
+                            <div class="font-bold text-violet-400 text-lg mb-2">React</div>
+                            <p class="text-sm text-gray-400">Developed dynamic and interactive user interfaces.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<section id="projects" class="py-12 px-4 md:px-8">
+    <h1 class="text-3xl md:text-4xl font-bold text-center mb-10">My Projects</h1>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform transition-transform hover:scale-105">
+            <img src="assets/project1.png" alt="Quiz App"
+                 class="w-full aspect-video object-cover">
+            <div class="p-6">
+                <h3 class="font-bold text-violet-400 text-2xl mb-2">Quiz App</h3>
+                <p class="text-gray-400 text-sm mb-4">A dynamic quiz application built with HTML, CSS, and JavaScript that challenges users with multiple-choice questions and provides instant feedback.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gray-700 text-xs px-2 py-1 rounded-full">Html</span>
+                    <span class="bg-gray-700 text-xs px-2 py-1 rounded-full">Css</span>
+                    <span class="bg-gray-700 text-xs px-2 py-1 rounded-full">JavaScript</span>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="https://quiz-app-seven-iota-18.vercel.app/ " class="px-4 py-2 bg-violet-500 text-slate-950 font-semibold rounded-full hover:bg-violet-600 transition-colors duration-300">Live Demo</a>
+                    <a href="https://github.com/vaani1290/Quiz-App" class="px-4 py-2 border-2 border-violet-500 text-violet-500 font-semibold rounded-full hover:bg-violet-500 hover:text-slate-950 transition-colors duration-300">GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform transition-transform hover:scale-105">
+            <img src="assets/project2.png" alt="Landing Page"
+                 class="w-full aspect-video object-cover">
+            <div class="p-6">
+                <h3 class="font-bold text-violet-400 text-2xl mb-2">Landing Page</h3>
+                <p class="text-gray-400 text-sm mb-4">A modern and fully responsive landing page built with HTML and CSS, designed to be visually appealing and provide a seamless user experience.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gray-700 text-xs px-2 py-1 rounded-full">HTML</span>
+                    <span class="bg-gray-700 text-xs px-2 py-1 rounded-full"> CSS</span>
+                   
+                </div>
+                <div class="flex space-x-4">
+                    <a href="#" class="px-4 py-2 bg-violet-500 text-slate-950 font-semibold rounded-full hover:bg-violet-600 transition-colors duration-300">Live Demo</a>
+                    <a href="https://github.com/vaani1290/frontend" class="px-4 py-2 border-2 border-violet-500 text-violet-500 font-semibold rounded-full hover:bg-violet-500 hover:text-slate-950 transition-colors duration-300">GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform transition-transform hover:scale-105">
+            <img src="assets/project3.png" alt="Food delivery"
+                 class="w-full aspect-video object-cover">
+            <div class="p-6">
+                <h3 class="font-bold text-violet-400 text-2xl mb-2">Food delivery</h3>
+                <p class="text-gray-400 text-sm mb-4">A full-stack food ordering platform that allows users to browse menus, add items to a cart, and place orders seamlessly.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gray-700 text-xs px-2 py-1 rounded-full">Html</span>
+                    <span class="bg-gray-700 text-xs px-2 py-1 rounded-full">Tailwind Css</span>
+                    <span class="bg-gray-700 text-xs px-2 py-1 rounded-full">JavaScript</span>
+                    <span class="bg-gray-700 text-xs px-2 py-1 rounded-full">React</span>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="https://food-delivery-beta-teal.vercel.app/" class="px-4 py-2 bg-violet-500 text-slate-950 font-semibold rounded-full hover:bg-violet-600 transition-colors duration-300">Live Demo</a>
+                    <a href="https://github.com/vaani1290/Food-delivery" class="px-4 py-2 border-2 border-violet-500 text-violet-500 font-semibold rounded-full hover:bg-violet-500 hover:text-slate-950 transition-colors duration-300">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="flex justify-center mt-8">
+        <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform transition-transform hover:scale-105 w-full md:w-1/2 lg:w-1/3">
+            <img src="assets/project4.png" alt="Calculator"
+                 class="w-full aspect-video object-cover">
+            <div class="p-6">
+                <h3 class="font-bold text-violet-400 text-2xl mb-2">Calculator</h3>
+                <p class="text-gray-400 text-sm mb-4">A responsive calculator web application built with HTML, CSS, and JavaScript, providing a user-friendly interface for performing basic mathematical operations.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gray-700 text-xs px-2 py-1 rounded-full">HTML</span>
+                    <span class="bg-gray-700 text-xs px-2 py-1 rounded-full"> CSS</span>
+                    <span class="bg-gray-700 text-xs px-2 py-1 rounded-full"> JavaScript</span>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="#" class="px-4 py-2 bg-violet-500 text-slate-950 font-semibold rounded-full hover:bg-violet-600 transition-colors duration-300">Live Demo</a>
+                    <a href="https://github.com/vaani1290/frontend" class="px-4 py-2 border-2 border-violet-500 text-violet-500 font-semibold rounded-full hover:bg-violet-500 hover:text-slate-950 transition-colors duration-300">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    </div>
+</section>
+
+
+   
+
+        <section id="contact" class="py-12 px-4 md:px-8">
+            <h1 class="text-3xl md:text-4xl font-bold text-center mb-10">Get in Touch</h1>
+            <div class="max-w-xl mx-auto">
+                <form action="#" method="POST" class="bg-gray-800 p-8 rounded-lg shadow-xl space-y-4">
+                    <div>
+                        <label for="name" class="block text-gray-400 font-semibold">Name</label>
+                        <input type="text" id="name" name="name" class="w-full mt-2 p-3 bg-gray-700 border border-gray-600 rounded-md text-white focus:outline-none focus:ring-2 focus:ring-violet-500">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-gray-400 font-semibold">Email</label>
+                        <input type="email" id="email" name="email" class="w-full mt-2 p-3 bg-gray-700 border border-gray-600 rounded-md text-white focus:outline-none focus:ring-2 focus:ring-violet-500">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-gray-400 font-semibold">Message</label>
+                        <textarea id="message" name="message" rows="4" class="w-full mt-2 p-3 bg-gray-700 border border-gray-600 rounded-md text-white focus:outline-none focus:ring-2 focus:ring-violet-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full px-6 py-3 mt-4 bg-violet-500 text-slate-950 font-semibold rounded-full hover:bg-violet-600 transition-colors duration-300">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 py-8 px-4">
+        <div class="flex flex-wrap justify-center md:justify-around gap-8 md:gap-12 lg:gap-24 text-center md:text-left">
+            <div class="flex-grow min-w-[200px] mb-4 md:mb-0">
+                <h3 class="text-lg font-bold text-violet-400 mb-2">Vaani's Portfolio</h3>
+                <p class="text-sm text-gray-400">Crafting code with creativity and precision.</p>
+            </div>
+            <div class="mb-4 md:mb-0">
+                <ul class="space-y-2">
+                    <li><a href="#home" class="text-gray-400 hover:text-white transition-colors duration-300">Home</a></li>
+                    <li><a href="#about" class="text-gray-400 hover:text-white transition-colors duration-300">About</a></li>
+                    <li><a href="#contact" class="text-gray-400 hover:text-white transition-colors duration-300">Contact</a></li>
+                    <li><a href="#projects" class="text-gray-400 hover:text-white transition-colors duration-300">Projects</a></li>
+                </ul>
+            </div>
+            <div class="mb-4 md:mb-0">
+                <ul class="space-y-2">
+                    <li><a href="https://github.com/vaani1290" target="_blank"
+                            class="text-gray-400 hover:text-white transition-colors duration-300">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/vaani-batan94" target="_blank"
+                            class="text-gray-400 hover:text-white transition-colors duration-300">LinkedIn</a></li>
+                    <li><a href="assets/Resume.png" target="_blank"
+                            class="text-gray-400 hover:text-white transition-colors duration-300">Resume</a></li>
+                    <li><a href="mailto:vaanibatan@gmail.com"
+                            class="text-gray-400 hover:text-white transition-colors duration-300">Email</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center pt-8 text-gray-500 text-sm">© 2025 Vaani's Portfolio | All rights reserved.</div>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed("#element", {
+            strings: ["Web Developer", "Problem Solver"],
+            typeSpeed: 50,
+            backSpeed: 30,
+            loop: true,
+        });
+    </script>
+</body>
+
+</html>
